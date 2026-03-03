@@ -1,0 +1,33 @@
+body{
+    background-image:url("../../images/jane.jpg");
+    background-repeat:no-repeat;
+}
+li {
+    color:red;
+}
+p{
+    background-color: aquamarine;
+}
+h{
+   color:black;
+}    
+p{
+    color:blue;
+}
+h{    background-color:blueviolet;
+}
+#p1{
+    background-color: brown;
+}
+#p2{
+    background-color:rgb(127, 144, 255);
+}
+#p3{
+    background-color:red;
+}
+
+form{
+    color:chartreuse;
+    font-size:40px;
+    background-color:cyan;
+}
